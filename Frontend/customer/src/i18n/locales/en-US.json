@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "title": "Dummy Shop",
+    "logout": "Logout"
+  },
+  "sidebar": {
+    "products": "Products",
+    "cart": "Cart",
+    "pastOrders": "Past Orders",
+    "store": "Store",
+    "logOut": "Log Out"
+  },
+  "login": {
+    "welcomeBack": "Welcome Back",
+    "subtitle": "Enter your email to continue",
+    "placeholder": "name@example.com",
+    "signingIn": "Signing in...",
+    "signIn": "Sign In"
+  },
+  "products": {
+    "title": "Store",
+    "subtitle": "Browse our latest collection.",
+    "searchPlaceholder": "Search products..."
+  },
+  "productCard": {
+    "inStock": "In Stock",
+    "price": "Price",
+    "add": "Add"
+  },
+  "cart": {
+    "emptyTitle": "Your cart is empty",
+    "emptySubtitle": "Looks like you haven't added anything yet.",
+    "startShopping": "Start Shopping",
+    "title": "Shopping Cart",
+    "qty": "Qty",
+    "total_label": "Total",
+    "removeFromCart": "Remove from cart",
+    "orderSummary": "Order Summary",
+    "subtotal": "Subtotal",
+    "tax": "Tax (18%)",
+    "total": "Total",
+    "checkout": "Checkout"
+  },
+  "orders": {
+    "title": "Order History",
+    "noOrders": "No orders yet",
+    "noOrdersSubtitle": "Your past orders will appear here.",
+    "orderId": "Order ID",
+    "delivered": "Delivered",
+    "needHelp": "Need help with this order?"
+  },
+  "processing": {
+    "processingTitle": "Processing Order",
+    "processingSubtitle": "Please wait while we confirm your details...",
+    "successTitle": "Order Confirmed!",
+    "successSubtitle": "Thank you for your purchase. Your order has been successfully placed and is being prepared.",
+    "viewOrders": "View My Orders"
+  },
+  "complaintForm": {
+    "placeholder": "Describe your issue with this order...",
+    "submitting": "Submitting...",
+    "submit": "Submit Complaint",
+    "success": "Complaint submitted successfully.",
+    "error": "Failed to submit complaint. Please try again."
+  },
+  "status": {
+    "pending": "Pending",
+    "resolved": "Resolved",
+    "escalated": "Escalated"
+  },
+  "priority": {
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "error": {
+    "notFound": "Complaint not found"
+  }
+}

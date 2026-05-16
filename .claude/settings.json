@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node ./node_modules/.bin/vite build)",
+      "Bash(python -c ' *)",
+      "Bash(conda run -n langchain python -c ' *)"
+    ]
+  }
+}

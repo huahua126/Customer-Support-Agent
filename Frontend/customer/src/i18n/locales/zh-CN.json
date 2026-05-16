@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "title": "演示商店",
+    "logout": "退出登录"
+  },
+  "sidebar": {
+    "products": "商品",
+    "cart": "购物车",
+    "pastOrders": "历史订单",
+    "store": "商店",
+    "logOut": "退出登录"
+  },
+  "login": {
+    "welcomeBack": "欢迎回来",
+    "subtitle": "请输入邮箱继续",
+    "placeholder": "name@example.com",
+    "signingIn": "登录中...",
+    "signIn": "登录"
+  },
+  "products": {
+    "title": "商店",
+    "subtitle": "浏览我们的最新商品。",
+    "searchPlaceholder": "搜索商品..."
+  },
+  "productCard": {
+    "inStock": "有货",
+    "price": "价格",
+    "add": "加入"
+  },
+  "cart": {
+    "emptyTitle": "购物车是空的",
+    "emptySubtitle": "看起来你还没有添加任何商品。",
+    "startShopping": "开始购物",
+    "title": "购物车",
+    "qty": "数量",
+    "total_label": "合计",
+    "removeFromCart": "从购物车移除",
+    "orderSummary": "订单摘要",
+    "subtotal": "小计",
+    "tax": "税费 (18%)",
+    "total": "总计",
+    "checkout": "去结算"
+  },
+  "orders": {
+    "title": "订单历史",
+    "noOrders": "暂无订单",
+    "noOrdersSubtitle": "您的历史订单会显示在这里。",
+    "orderId": "订单编号",
+    "delivered": "已送达",
+    "needHelp": "需要帮助？"
+  },
+  "processing": {
+    "processingTitle": "正在处理订单",
+    "processingSubtitle": "请稍候，正在确认您的订单信息...",
+    "successTitle": "订单已确认！",
+    "successSubtitle": "感谢您的购买。您的订单已成功提交，正在准备中。",
+    "viewOrders": "查看我的订单"
+  },
+  "complaintForm": {
+    "placeholder": "描述您对此订单的问题...",
+    "submitting": "提交中...",
+    "submit": "提交投诉",
+    "success": "投诉已成功提交。",
+    "error": "投诉提交失败，请重试。"
+  },
+  "status": {
+    "pending": "待处理",
+    "resolved": "已解决",
+    "escalated": "已升级"
+  },
+  "priority": {
+    "high": "高",
+    "medium": "中",
+    "low": "低"
+  },
+  "error": {
+    "notFound": "投诉未找到"
+  }
+}
